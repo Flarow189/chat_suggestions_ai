@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chat Suggestions</title>
+    <style>
+        body { font-family: Arial, sans-serif; min-width: 250px; padding: 16px; }
+        #suggestions { margin-top: 16px; }
+        select, button { margin-top: 8px; width: 100%; }
+    </style>
+</head>
+<body>
+    <h3>AI Chat Suggestions</h3>
+    <label for="tone">Tone:</label>
+    <select id="tone">
+        <option value="friendly">Friendly</option>
+        <option value="assertive">Assertive</option>
+        <option value="apologetic">Apologetic</option>
+        <option value="supportive">Supportive</option>
+    </select>
+    <button id="get-suggestion">Get Suggestion</button>
+    <div id="suggestions">No suggestion yet.</div>
+    <script src="popup.js"></script>
+</body>
+</html> 

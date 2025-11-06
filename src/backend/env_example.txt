@@ -1,0 +1,9 @@
+# OpenAI API Configuration
+OPENAI_API_KEY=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
+
+# Server Configuration
+HOST=0.0.0.0
+PORT=8000
+
+# Optional: Hugging Face API (alternative to OpenAI)
+# HUGGINGFACE_API_KEY=your_huggingface_api_key_here 
